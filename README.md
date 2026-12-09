@@ -99,9 +99,9 @@ Everything profiled for Coinme is published on APIs.io rather than in this repos
 - [Coinme Verify API](https://apis.io/apis/coinme/coinme-verify-api/) — The Verify API from Coinme — 1 operation(s) for verify.
 - [Coinme Wallets API](https://apis.io/apis/coinme/coinme-wallets-api/) — The Wallets API from Coinme — 2 operation(s) for wallets.
 - [Coinme Widget API](https://apis.io/apis/coinme/coinme-widget-api/) — The Widget API from Coinme — 1 operation(s) for widget.
-- [Coinme Mobile Auth API](https://apis.io/apis/coinme/coinme-mobile-auth-api/) — The Mobile Auth API from Coinme — 1 operation(s) for mobile auth.
-- [Coinme Payment Methods API](https://apis.io/apis/coinme/coinme-payment-methods-api/) — The Payment Methods API from Coinme — 3 operation(s) for payment methods.
-- [Coinme Transaction History API](https://apis.io/apis/coinme/coinme-transaction-history-api/) — The Transaction History API from Coinme — 1 operation(s) for transaction history.
+- [Coinme Mobile Auth API](https://apis.io/apis/coinme/coinme-mobile-auth-api/) — The Mobile Auth API from Coinme, for mobile auth.
+- [Coinme Payment Methods API](https://apis.io/apis/coinme/coinme-payment-methods-api/) — The Payment Methods API from Coinme, for payment methods.
+- [Coinme Transaction History API](https://apis.io/apis/coinme/coinme-transaction-history-api/) — The Transaction History API from Coinme, for transaction history.
 
 ### Published properties
 
@@ -168,6 +168,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Coinme Caas Overlay](https://apis.io/overlays/coinme/coinme-caas-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Coinme API Rules](https://apis.io/rules/coinme/coinme-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -200,18 +206,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 58.2 |
-| Contract governance | 18.2 |
-| Operational transparency | 15.8 |
-| Developer ergonomics | 61.3 |
-| Access clarity | 46.1 |
+| Contract quality | 60.0 |
+| Contract governance | 31.8 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 70.8 |
+| Access clarity | 50.0 |
 
-**Agent readiness 29.8** — agent-ready
+**Agent readiness 44.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -219,25 +225,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 42.9** — Payments
+**Regulatory alignment 37.5** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/coinme/](https://apis.io/providers/coinme/).
 
