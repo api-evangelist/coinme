@@ -162,11 +162,36 @@ Postman and Open Collection request collections.
 - [Coinme Crypto-as-a-Service AuthLinkResult Transactions API](https://apis.io/collections/coinme/open-coinme-transactions-api/)
 - …and 31 more published on APIs.io
 
-#### Overlays (1)
+#### Overlays (29)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Coinme Authlinkresult Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-authlinkresult-api-phrasing-overlay/)
+- [Coinme Authorize Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-authorize-api-phrasing-overlay/)
+- [Coinme Businessonboarding Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-businessonboarding-api-phrasing-overlay/)
 - [Coinme Caas Overlay](https://apis.io/overlays/coinme/coinme-caas-overlay/)
+- [Coinme Cryptoassetbalance Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-cryptoassetbalance-api-phrasing-overlay/)
+- [Coinme Cryptochains Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-cryptochains-api-phrasing-overlay/)
+- [Coinme Cryptoquote Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-cryptoquote-api-phrasing-overlay/)
+- [Coinme Customeronboarding Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-customeronboarding-api-phrasing-overlay/)
+- [Coinme Historiccryptodata Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-historiccryptodata-api-phrasing-overlay/)
+- [Coinme Identity Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-identity-api-phrasing-overlay/)
+- [Coinme Locationlicensing Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-locationlicensing-api-phrasing-overlay/)
+- [Coinme Locations Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-locations-api-phrasing-overlay/)
+- [Coinme Mobile Auth Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-mobile-auth-api-phrasing-overlay/)
+- [Coinme Mobileauthfinish Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-mobileauthfinish-api-phrasing-overlay/)
+- [Coinme Order Template Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-order-template-api-phrasing-overlay/)
+- [Coinme Payment Methods Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-payment-methods-api-phrasing-overlay/)
+- [Coinme Quote And Transaction Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-quote-and-transaction-api-phrasing-overlay/)
+- [Coinme Send Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-send-api-phrasing-overlay/)
+- [Coinme Sendauthsms Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-sendauthsms-api-phrasing-overlay/)
+- [Coinme Services Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-services-api-phrasing-overlay/)
+- [Coinme Smsauth Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-smsauth-api-phrasing-overlay/)
+- [Coinme Submit Blockchain Id Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-submit-blockchain-id-api-phrasing-overlay/)
+- [Coinme Transaction Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-transaction-api-phrasing-overlay/)
+- [Coinme Transaction History Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-transaction-history-api-phrasing-overlay/)
+- [Coinme Transactionlimits Api Phrasing Overlay](https://apis.io/overlays/coinme/coinme-transactionlimits-api-phrasing-overlay/)
+- …and 4 more published on APIs.io
 
 #### Governance rules (1)
 
@@ -186,6 +211,12 @@ Authentication, trust centre, and vulnerability disclosure.
 The permissions the API asks for.
 
 - [Coinme Scopes](https://apis.io/scopes/coinme/coinme-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Coinme Plans Pricing](https://apis.io/plans/coinme/coinme-plans-pricing/)
 
 ## Where to find this API
 
